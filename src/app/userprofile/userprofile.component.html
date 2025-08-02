@@ -1,0 +1,26 @@
+<div *ngIf="userData" class="Profile-container">
+    <h2 class="profile-heading">Welcome,{{userData.name}}</h2>
+    <h6>Your email :{{userData.email}}</h6>
+    <br/>
+    <br/>
+    
+<p>Haii {{userData.name}}  what on your mind!!</p>
+<br/>
+<p>Happy/sad/intermediate/too sad/nothing</p>
+<br/>
+
+ <textarea [(ngModel)]="feedData.feedbackmsg" rows="4" cols="50" placeholder="Type your feedback here..."></textarea>
+  <br /><br /> 
+
+
+ <button class="btn btn-primary" (click)="addfeedback()">Submit</button>
+ <div *ngIf="fresp" class="alert alert-info mt-3">
+  {{ fresp }}
+</div>
+ </div>
+ <br/>
+ <button class="btn btn-danger" (click)="logout()">Logout</button>
+<div *ngIf="!userData">
+<p>User not found</p>
+</div>
+

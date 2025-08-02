@@ -1,0 +1,40 @@
+
+
+    <div class="container mt-4">
+
+
+  <div class="d-flex  mb-3">
+    <button class="btn btn-primary" (click)="getTopmostfeedback()">Get Top Feedback</button>
+    <button class="btn btn-danger" (click)="logout()">Logout</button>
+  </div>
+
+  <h2>User Feedbacks</h2>
+
+  <table *ngIf="feedbacklist.length > 0" class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Feedback ID</th>
+        <th>Feedback Message</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of feedbacklist">
+        <td>{{ item.fid }}</td>
+        <td>{{ item.feedbackmsg }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  <div *ngIf="feedbacklist.length == 0" class="alert alert-info">
+    No feedbacks found.
+  </div>
+
+
+  <div *ngIf="topFeedback" class="alert alert-success mt-3">
+    <p>Most people are  {{ topFeedback }}  today</p>
+  </div>
+
+</div>
+
+

@@ -1,0 +1,16 @@
+<div class="admin-container">
+  <h2>Admin Login</h2>
+
+  <input   type="text"   placeholder="Username"   [(ngModel)]="admindata.username" class="form-control" />
+  <br />
+
+  <input type="password" placeholder="Password" [(ngModel)]="admindata.password" class="form-control" />
+  <br />
+
+  <button class="btn btn-primary" (click)="adminlogin()">Login</button>
+
+  <div *ngIf="adminresp" class="text-danger mt-2">
+    {{ adminresp }}
+  </div>
+</div>
+

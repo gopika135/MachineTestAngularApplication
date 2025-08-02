@@ -1,0 +1,15 @@
+<div class="container mx-auto mx-w-md p-8 shadow-lg rounded-lg">
+    <h2 class="text-2xl font-bold text-center mb-6">Login Form</h2>
+    <form (ngSubmit)="onLogin()">
+        <label for="Username">User name</label>
+        <input type="text" id="uname" [(ngModel)]="logData.username" name="uname" required placeholder="Enter username"/>
+         <label for="Password"> Password</label>
+        <input type="text" id="pwd" [(ngModel)]="logData.password" name="password" required placeholder="Enter Password"/>
+        <button type="submit">Login   </button>
+        <br/>
+        <br/>
+        <label class="text-danger">{{loginResponse}}</label>
+    </form>
+
+</div>
+
